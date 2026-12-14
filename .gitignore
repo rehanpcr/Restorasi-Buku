@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*:Zone.Identifier
+/models/
+/data/
+/checkpoints/samples/
+/hasil_evaluasi/*.png

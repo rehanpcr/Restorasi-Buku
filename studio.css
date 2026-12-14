@@ -1,0 +1,270 @@
+.gradio-container {
+    --studio-ink: #15333d;
+    --studio-muted: #506671;
+    --studio-line: #dae5ea;
+    --studio-paper: #f3f7f9;
+    --studio-panel: #ffffff;
+    --studio-accent: #004B5F;
+    background: var(--studio-paper) !important;
+    color-scheme: light;
+    min-height: 100vh;
+}
+
+.gradio-container.dark, .dark .gradio-container {
+    --studio-ink: #e3f1f5;
+    --studio-muted: #acc3cd;
+    --studio-line: #314b55;
+    --studio-paper: #14252d;
+    --studio-panel: #1c333e;
+    --studio-accent: #004B5F;
+    color-scheme: dark;
+}
+
+.gradio-container .main {
+    max-width: 1370px !important;
+    margin: 0 auto;
+    padding-inline: clamp(14px, 3vw, 48px);
+}
+
+.studio-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0 18px;
+    border-bottom: 1px solid var(--studio-line);
+    color: var(--studio-ink);
+}
+
+.studio-mark {
+    display: grid;
+    place-items: center;
+    width: 37px;
+    height: 37px;
+    border-radius: 10px;
+    background: var(--studio-accent);
+    color: #fff;
+    font: bold 23px Georgia, serif;
+}
+
+.studio-name {
+    font-weight: 700;
+    letter-spacing: -.025em;
+}
+
+.studio-local {
+    margin-left: auto;
+    color: var(--studio-muted);
+    font-size: .825rem;
+}
+
+#studio-intro {
+    padding: clamp(16px, 3vw, 36px) 0 15px;
+}
+
+#studio-intro h1 {
+    margin: 0 0 8px;
+    color: var(--studio-ink);
+    font: 500 clamp(32px, 5vw, 56px)/1.08 Georgia, serif;
+    letter-spacing: -.045em;
+}
+
+#studio-intro p, .studio-caption p, .studio-preview-heading p {
+    color: var(--studio-muted);
+}
+
+#studio-workspace {
+    gap: 18px;
+    padding-bottom: 24px;
+}
+
+#studio-workspace .studio-panel {
+    padding: clamp(14px, 2vw, 22px);
+    border: 1px solid var(--studio-line);
+    border-radius: 18px;
+    background: var(--studio-panel);
+    box-shadow: 0 5px 20px #004b5f0d;
+}
+
+.studio-heading h2, .studio-preview-heading h2 {
+    margin: 0;
+    font-size: 1.1rem;
+    color: var(--studio-ink);
+    letter-spacing: -.025em;
+}
+
+.studio-divider, #studio-export {
+    border-top: 1px solid var(--studio-line);
+    margin-top: 6px;
+    padding-top: 14px;
+}
+
+.studio-caption p {
+    margin: 0;
+    font-size: .8rem;
+}
+
+.studio-preview-heading {
+    padding: 6px 0 2px;
+}
+
+#source-upload {
+    border: 1px dashed var(--studio-line);
+    border-radius: 12px;
+}
+
+#restoration-comparison {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+#restore-action {
+    min-height: 46px;
+    margin-top: 3px;
+    background: var(--studio-accent);
+    border-color: var(--studio-accent);
+    color: white;
+    font-weight: 700;
+}
+
+#restore-action:hover {
+    background: #003747;
+}
+
+@media (max-width: 680px) {
+    #studio-workspace > .studio-panel {
+        min-width: 0 !important;
+        flex-basis: 100%;
+    }
+
+}
+
+.quality-dashboard, .quality-empty {
+    color: var(--studio-ink);
+}
+
+.quality-dashboard h2, .quality-empty h2 {
+    margin: 12px 0 8px;
+    font-size: 1.15rem;
+    font-weight: 700;
+}
+
+.quality-cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.quality-card {
+    min-width: 0;
+    padding: 14px;
+    border: 1px solid var(--studio-line);
+    border-radius: 14px;
+    background: var(--studio-paper);
+}
+
+.quality-card h3 {
+    margin: 0;
+    font-size: .88rem;
+    font-weight: 700;
+}
+
+.quality-card strong {
+    display: block;
+    margin: 7px 0 3px;
+    font-size: 1.8rem;
+    line-height: 1.15;
+    font-variant-numeric: tabular-nums;
+}
+
+.quality-card p, .quality-note, .quality-empty p {
+    margin: 5px 0 8px;
+    color: var(--studio-muted);
+    font-size: .82rem;
+}
+
+.quality-scroll {
+    max-height: 420px;
+    overflow: auto;
+    border: 1px solid var(--studio-line);
+    border-radius: 12px;
+}
+
+.quality-scroll:focus-visible {
+    outline: 2px solid var(--studio-accent);
+    outline-offset: 2px;
+}
+
+.quality-table {
+    width: 100%;
+    min-width: 660px;
+    border-collapse: separate;
+    border-spacing: 0;
+    font-size: .82rem;
+    font-variant-numeric: tabular-nums;
+}
+
+.quality-table thead {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background: var(--studio-paper);
+}
+
+.quality-table th, .quality-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--studio-line);
+    text-align: right;
+}
+
+.quality-table thead th[colspan] { text-align: center; }
+.quality-table th[scope="row"], .quality-table th[rowspan] { text-align: left; }
+.quality-table th[scope="row"] { min-width: 125px; overflow-wrap: anywhere; }
+.quality-table tbody tr:nth-child(even) { background: var(--studio-paper); }
+.quality-table .quality-group-start { border-left: 1px solid var(--studio-line); }
+.quality-after { font-weight: 700; }
+
+.quality-change {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: flex-end;
+    gap: 3px 6px;
+    border-radius: 7px;
+    padding: 4px 7px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.quality-change small { font-size: .71rem; font-weight: 600; }
+.quality-change.better { background: #deefe7; color: #175944; }
+.quality-change.steady { background: var(--studio-line); color: var(--studio-ink); }
+.quality-unavailable { color: var(--studio-muted); }
+
+@media (max-width: 800px) {
+    .quality-cards { grid-template-columns: repeat(auto-fit, minmax(155px, 1fr)); }
+}
+
+.quality-table .quality-interpretation {
+    min-width: 175px;
+    border-left: 1px solid var(--studio-line);
+    text-align: left;
+}
+
+.quality-guide {
+    margin-top: 12px;
+    padding: 12px 16px;
+    border: 1px solid var(--studio-line);
+    border-radius: 12px;
+    background: var(--studio-paper);
+}
+
+.quality-verdict.better, .quality-verdict.worse {
+    display: block;
+    padding: 6px 8px;
+    border-radius: 7px;
+}
+
+.quality-verdict.better { background: #deefe7; color: #175944; }
+.quality-verdict.worse { background: #fbe5e5; color: #921f25; }
+.quality-change.worse { background: #fbe5e5; color: #921f25; }

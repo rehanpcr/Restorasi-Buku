@@ -1,0 +1,7 @@
+Kategori,Metode,PSNR,SSIM
+Teks,Input rusak (tanpa model),12.03,0.6358
+Teks,Model L1 (tahap 1),21.02,0.8688
+Teks,Model GAN,19.73,0.8174
+Gambar,Input rusak (tanpa model),15.28,0.5601
+Gambar,Model L1 (tahap 1),19.29,0.6240
+Gambar,Model GAN,19.07,0.6249
